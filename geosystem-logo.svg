@@ -1,0 +1,45 @@
+<svg xmlns="http://w3.org" viewBox="0 0 500 140" width="100%" height="auto">
+  <defs>
+    <!-- Smooth gradient transitions for modern tech look -->
+    <linearGradient id="soilGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D9531E" />
+      <stop offset="100%" stop-color="#A0330D" />
+    </linearGradient>
+    <linearGradient id="techGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A2540" />
+      <stop offset="100%" stop-color="#1E40AF" />
+    </linearGradient>
+  </defs>
+
+  <!-- EMBLEM ICON -->
+  <g transform="translate(10, 10)">
+    <!-- Outer Precision Ring -->
+    <circle cx="60" cy="60" r="56" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.6"/>
+    
+    <!-- Base Computational Shield -->
+    <circle cx="60" cy="60" r="50" fill="#0A2540" />
+    
+    <!-- Upper Tech Grid Mesh -->
+    <path d="M25,40 Q60,15 95,40 M18,50 Q60,25 102,50 M60,10 L60,60 M35,22 L75,58 M85,22 L45,58" fill="none" stroke="#38BDF8" stroke-width="1.5" opacity="0.4"/>
+    
+    <!-- Geotechnical Strata / Soil Layers (Slicing 45° Shear Plane) -->
+    <path d="M15,65 L70,110 L102,72 L85,55 L60,78 L30,50 Z" fill="url(#soilGrad)" />
+    <path d="M22,78 L65,112 L80,112 L35,78 Z" fill="#FDBA74" opacity="0.8"/>
+    <path d="M32,90 L55,112 L68,112 L45,90 Z" fill="#A0330D" />
+    
+    <!-- Center Precision Node Point -->
+    <circle cx="60" cy="60" r="4" fill="#FFFFFF" stroke="#D9531E" stroke-width="2"/>
+  </g>
+
+  <!-- TYPOGRAPHY SECTION -->
+  <!-- Main Brand Name -->
+  <text x="145" y="62" font-family="'Inter', 'Montserrat', 'Segoe UI', sans-serif" font-size="34" font-weight="800" fill="#0A2540" letter-spacing="1.5">GEOSYSTEM</text>
+  <text x="390" y="62" font-family="'Inter', 'Montserrat', 'Segoe UI', sans-serif" font-size="34" font-weight="300" fill="#D9531E" letter-spacing="1">LAB</text>
+  
+  <!-- Institutional Backing Text -->
+  <text x="148" y="92" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#64748B" letter-spacing="4">IIT MADRAS</text>
+  
+  <!-- Bottom Context Border -->
+  <line x1="148" y1="104" x2="470" y2="104" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="148" y="120" font-family="'Inter', 'Segoe UI', sans-serif" font-size="10" font-weight="500" fill="#94A3B8" letter-spacing="1">GEOTECHNICAL COMPUTATION &amp; ANALYSIS SUITE</text>
+</svg>
