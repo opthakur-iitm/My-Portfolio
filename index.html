@@ -1979,7 +1979,7 @@
       let Nq = 1, Nc = 5.14, Ny_M = 0, Ny_H = 0;
       if (phi > 0) {
         Nq = Math.exp(Math.PI * Math.tan(phi_rad)) * Math.pow(Math.tan(Math.PI/4 + phi_rad/2), 2);
-        Nc = (Nq - 1) / Math.tan(phi_rad);
+        Nc = (Nq - 1) / Math.cot(phi_rad);
         Ny_M = (Nq - 1) * Math.tan(1.4 * phi_rad);
         Ny_H = 1.5 * (Nq - 1) * Math.tan(phi_rad);
       }
@@ -1999,7 +1999,7 @@
       else if (shape === 'rectangular') { sc_T = 1.0 + 0.3*(B/L); sy_T = 1.0 - 0.2*(B/L); }
       
       const q_ult_Terzaghi = (c * Nc * sc_T) + (q_eff * Nq * sq_T) + (0.5 * gamma_base * B * Ny_T * sy_T);
-
+      
       
       
       // --- Meyerhof ---///////
