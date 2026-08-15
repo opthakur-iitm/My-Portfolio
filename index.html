@@ -1986,7 +1986,7 @@
 
       const Kp = Math.pow(Math.tan(Math.PI/4 + phi_rad/2), 2);
 
-      // --- Terzaghi ---
+      // --- Terzaghi ---/////
       let Ny_T = 0;
       if (phi > 0) {
           Ny_T = 0.5 * Math.tan(phi_rad) * (Math.pow(Math.exp( (3*Math.PI/2 - phi_rad) * Math.tan(phi_rad) ) / (2 * Math.pow(Math.cos(Math.PI/4 + phi_rad/2), 2)), 2) - 1);
@@ -2000,7 +2000,9 @@
       
       const q_ult_Terzaghi = (c * Nc * sc_T) + (q_eff * Nq * sq_T) + (0.5 * gamma_base * B * Ny_T * sy_T);
 
-      // --- Meyerhof ---
+      
+      
+      // --- Meyerhof ---///////
       let sc_M = 1, sq_M = 1, sy_M = 1;
       if (shape !== 'strip') {
           sc_M = 1 + 0.2 * Kp * (B/L);
@@ -2014,7 +2016,8 @@
 
       const q_ult_Meyerhof = (c * Nc * sc_M * dc_M) + (q_eff * Nq * sq_M * dq_M) + (0.5 * gamma_base * B * Ny_M * sy_M * dy_M);
 
-      // --- Hansen ---
+      
+      // --- Hansen ---/////
       let sc_H = 1, sq_H = 1, sy_H = 1;
       if (shape !== 'strip') {
           sc_H = phi > 0 ? 1 + (Nq/Nc) * (B/L) : 1 + 0.2*(B/L);
