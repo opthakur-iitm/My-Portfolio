@@ -17,79 +17,6 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="The GeoNexus">
 
-
-
-
-  <svg xmlns="http://w3.org" viewBox="0 0 500 140" width="100%" height="auto">
-  <defs>
-    <!-- Smooth gradient transitions for modern tech look -->
-    <linearGradient id="soilGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#D9531E" />
-      <stop offset="100%" stop-color="#A0330D" />
-    </linearGradient>
-    <linearGradient id="techGrad" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0A2540" />
-      <stop offset="100%" stop-color="#1E40AF" />
-    </linearGradient>
-  </defs>
-
-  <!-- EMBLEM ICON -->
-  <g transform="translate(10, 10)">
-    <!-- Outer Precision Ring -->
-    <circle cx="60" cy="60" r="56" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.6"/>
-    
-    <!-- Base Computational Shield -->
-    <circle cx="60" cy="60" r="50" fill="#0A2540" />
-    
-    <!-- Upper Tech Grid Mesh -->
-    <path d="M25,40 Q60,15 95,40 M18,50 Q60,25 102,50 M60,10 L60,60 M35,22 L75,58 M85,22 L45,58" fill="none" stroke="#38BDF8" stroke-width="1.5" opacity="0.4"/>
-    
-    <!-- Geotechnical Strata / Soil Layers (Slicing 45° Shear Plane) -->
-    <path d="M15,65 L70,110 L102,72 L85,55 L60,78 L30,50 Z" fill="url(#soilGrad)" />
-    <path d="M22,78 L65,112 L80,112 L35,78 Z" fill="#FDBA74" opacity="0.8"/>
-    <path d="M32,90 L55,112 L68,112 L45,90 Z" fill="#A0330D" />
-    
-    <!-- Center Precision Node Point -->
-    <circle cx="60" cy="60" r="4" fill="#FFFFFF" stroke="#D9531E" stroke-width="2"/>
-  </g>
-
-  <!-- TYPOGRAPHY SECTION -->
-  <!-- Main Brand Name -->
-  <text x="145" y="62" font-family="'Inter', 'Montserrat', 'Segoe UI', sans-serif" font-size="34" font-weight="800" fill="#0A2540" letter-spacing="1.5">GEOSYSTEM</text>
-  <text x="390" y="62" font-family="'Inter', 'Montserrat', 'Segoe UI', sans-serif" font-size="34" font-weight="300" fill="#D9531E" letter-spacing="1">LAB</text>
-  
-  <!-- Institutional Backing Text -->
-  <text x="148" y="92" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#64748B" letter-spacing="4">IIT MADRAS</text>
-  
-  <!-- Bottom Context Border -->
-  <line x1="148" y1="104" x2="470" y2="104" stroke="#E2E8F0" stroke-width="2"/>
-  <text x="148" y="120" font-family="'Inter', 'Segoe UI', sans-serif" font-size="10" font-weight="500" fill="#94A3B8" letter-spacing="1">GEOTECHNICAL COMPUTATION &amp; ANALYSIS SUITE</text>
-</svg>
-
-
-
-  
-
-
-  
-
-  
-<nav class="flex items-center justify-between px-6 py-4 bg-white border-b border-slate-200">
-  <div class="w-64">
-    <!-- Insert the SVG Here -->
-    <img src="/assets/geosystem-logo.svg" alt="Geosystem Lab IITM Logo">
-  </div>
-  <div class="flex gap-4">
-    <a href="#calculators" class="text-slate-600 hover:text-navy-900 font-medium">Tools</a>
-    <a href="#docs" class="text-slate-600 hover:text-navy-900 font-medium">Lab Docs</a>
-  </div>
-</nav>
-
-
-
-
-
-  
   <!-- Website Icon (Favicon) -->
   <link rel="icon" type="image/png" href="https://thegeonexus.in/favicon.png">
   
@@ -118,7 +45,7 @@
     "url": "https://thegeonexus.in",
     "image": "https://thegeonexus.in/favicon.png",
     "jobTitle": "Civil & Geotechnical Engineer",
-    "description": "Geotechnical Engineer, Numerical Modeling, and Geo-AI Researcher specializing in PINNs, foundation engineering, and infrastructure execution.",
+    "description": "Geotechnical engineer and M.Tech student at IIT Madras studying DeepONet for engineering mechanics.",
     "worksFor": {
       "@type": "Organization",
       "name": "The GeoNexus"
@@ -743,7 +670,7 @@
     <div class="profile-section">
       <img src="myprofile.png" alt="O.P. Thakur Profile" class="profile-img" onclick="window.open(this.src, '_blank')">
       <h1>Om Prakash Thakur</h1>
-      <div class="tagline">Geotechnical Engineer | Geo-AI Researcher | Numerical Modeller | IITian</div>
+      <div class="tagline">Geotechnical Engineer | M.Tech at IIT Madras | Scientific Machine Learning</div>
       <div class="tagline" style="color: #4da6ff;">"Decoding The Ground, Designing The Future"</div>
     </div>
   
@@ -762,7 +689,7 @@
     
     <div class="social-grid-container">
       <!-- Google Scholar -->
-      <a href="YOUR_GOOGLE_SCHOLAR_LINK_HERE" target="_blank" class="custom-social-btn btn-gs">
+      <a aria-disabled="true" title="Profile link coming soon" class="custom-social-btn btn-gs">
         <i class="ai ai-google-scholar" style="color: #4285F4; font-size: 22px;"></i>
         <span>Google Scholar</span>
       </a>
@@ -780,13 +707,13 @@
       </a>
 
       <!-- Scopus -->
-      <a href="YOUR_SCOPUS_LINK_HERE" target="_blank" class="custom-social-btn btn-sc">
+      <a aria-disabled="true" title="Profile link coming soon" class="custom-social-btn btn-sc">
         <i class="ai ai-scopus" style="color: #FF6F00; font-size: 22px;"></i>
         <span>Scopus</span>
       </a>
 
       <!-- EGU Profile -->
-      <a href="YOUR_EGU_LINK_HERE" target="_blank" class="custom-social-btn btn-egu">
+      <a aria-disabled="true" title="Profile link coming soon" class="custom-social-btn btn-egu">
         <i class="fas fa-earth-americas" style="color: #00447C; font-size: 22px;"></i>
         <span>EGU Profile</span>
       </a>
@@ -798,7 +725,7 @@
     </a>
 
       <!-- AGU Profile -->
-      <a href="YOUR_AGU_LINK_HERE" target="_blank" class="custom-social-btn btn-agu">
+      <a aria-disabled="true" title="Profile link coming soon" class="custom-social-btn btn-agu">
         <i class="fas fa-globe" style="color: #003366; font-size: 22px;"></i>
         <span>AGU Profile</span>
       </a>
@@ -845,26 +772,26 @@
     </div>
 
     <div class="container">
-      <h2 class="text-dark border-bottom pb-2 mb-4">Track: Geo-AI & Smart Geotechnics </h2>
-      <p class="text-secondary mb-4 fs-5">My core research focus lies at the intersection of geotechnical engineering and artificial intelligence.</p>
+      <h2 class="text-dark border-bottom pb-2 mb-4">DeepONet for Engineering Mechanics</h2>
+      <p class="text-secondary mb-4 fs-5">At IIT Madras, I study how Deep Operator Networks (DeepONet) can help describe the behaviour of soils and other engineering materials.</p>
       
       <div class="row g-4">
         <div class="col-md-6">
-          <h3 class="h5 text-info mb-3"><i class="fas fa-network-wired me-2"></i>Physics-Informed Neural Networks</h3>
+          <h3 class="h5 text-info mb-3"><i class="fas fa-network-wired me-2"></i>Research interests</h3>
           <ul class="text-secondary">
-            <li class="mb-2">Developing PINN solvers for Terzaghi 1D consolidation and seepage PDEs.</li>
-            <li class="mb-2">Embedding governing PDEs to solve geomechanics challenges with sparse datasets.</li>
-            <li class="mb-2">Developed Terzaghi Bearing Capacity Calculator.</li>
-            <li class="mb-2">Developed SPT N₆₀ Energy Correction Modeler.</li>
+            <li class="mb-2">Scientific machine learning for geotechnical engineering</li>
+            <li class="mb-2">Continuum mechanics and material behaviour</li>
+            <li class="mb-2">Soil dynamics and earthquake wave propagation</li>
+
           </ul>
         </div>
 
         <div class="col-md-6">
-          <h3 class="h5 text-info mb-3"><i class="fas fa-laptop-code me-2"></i>Machine & Deep Learning</h3>
+          <h3 class="h5 text-info mb-3"><i class="fas fa-laptop-code me-2"></i>Educational tools</h3>
           <ul class="text-secondary">
-            <li class="mb-2">Utilizing XGBoost, Random Forest, and SVM for soil classification and liquefaction prediction.</li>
-            <li class="mb-2">Implementing LSTM networks for time-series settlement monitoring.</li>
-            <li class="mb-2">Developed 1D Consolidation Settlement Simulator.</li>
+            <li class="mb-2">Terzaghi Bearing Capacity Calculator</li>
+            <li class="mb-2">SPT N₆₀ Energy Correction Modeler</li>
+            <li class="mb-2">1D Consolidation Settlement Simulator</li>
           </ul>
         </div>
       </div>
@@ -2231,7 +2158,7 @@
       } else if (input.includes('calc') || input.includes('spt') || input.includes('bearing') || input.includes('tool') || input.includes('software')) {
         return "🧮 <strong>Interactive Calculators:</strong> You can test live geotechnical simulations for Bearing Capacity, SPT N60 Energy Corrections, and 1D Consolidation Settlement right here! <a href='#geonexus' onclick='openTab(null, \"geonexus\"); toggleChat();'>Open The GeoNexus Dashboard</a>.";
       } else if (input.includes('research') || input.includes('ai') || input.includes('ml') || input.includes('pinn') || input.includes('machine learning')) {
-        return "🤖 <strong>Geo-AI Research:</strong> His research bridges classical geotechnics with Physics-Informed Neural Networks (PINNs), using XGBoost and Random Forest for soil classification and liquefaction prediction. <a href='#research' onclick='openTab(null, \"research\"); toggleChat();'>Explore Research Track</a>.";
+        return "🤖 <strong>Geo-AI Research:</strong> His M.Tech research at IIT Madras focuses on DeepONet for engineering mechanics. His interests include geotechnical engineering, soil dynamics and earthquake waves. <a href='#research' onclick='openTab(null, \"research\"); toggleChat();'>Explore Research Track</a>.";
       } else if (input.includes('contact') || input.includes('email') || input.includes('hire') || input.includes('phone') || input.includes('mandi')) {
         return "📧 <strong>Get in Touch:</strong> You can email him directly at <a href='mailto:opthakuriitm@gmail.com'>opthakuriitm@gmail.com</a> or check his full address in Himachal Pradesh at the bottom of the page!";
       } else if (input.includes('blog') || input.includes('write') || input.includes('studio') || input.includes('article')) {
